@@ -1,4 +1,4 @@
-package com.apex;
+package com.apex.backtest;
 
 import com.apex.backtest.model.BacktestResult;
 import com.apex.backtest.model.PriceBar;
